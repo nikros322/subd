@@ -1,0 +1,7 @@
+﻿target/
+.idea/
+*.iml
+*.log
+req.json
+res*.json
+response.json
